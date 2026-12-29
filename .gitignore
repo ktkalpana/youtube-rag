@@ -17,9 +17,19 @@ frontend/vite.config.d.ts
 
 # Local configuration and application data
 .env
+.env.*
+!.env.example
 backend/.env
 data/chroma/*
 !data/chroma/.gitkeep
+
+# Build outputs, dependencies, and Vercel local metadata
+.vercel/
+node_modules/
+dist/
+build/
+.next/
+__pycache__/
 
 # Editor and operating-system files
 .vscode/
